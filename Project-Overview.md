@@ -19,16 +19,12 @@ TBD: Mention any content covered in previous assignments, lectures, or book sect
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+N/A
 
 # Source Code Organization
-TBD: Modify the content below:
+Buildroot repository will be hosted at 
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Application code will be hosted at https://github.com/cu-ecen-aeld/final-project-spinoandraptos
 
 # Group Overview
 TBD: Fill in this section for group projects, delete it for individual projects
