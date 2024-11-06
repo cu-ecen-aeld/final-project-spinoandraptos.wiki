@@ -1,6 +1,4 @@
-# Status Icons
-Please use these status icons for the status column:
-
+## Status Icons
 ❌ Not started (Issue should include DoD)
 
 ✔️ Complete (Issue should contain detail about implementation, DoD in description should be up to date)
@@ -9,4 +7,4 @@ Please use these status icons for the status column:
 
 🔴 Blocked (Issue should include DoD and contain link to blocker)
 
-Project Backlog
+# Project Backlog
