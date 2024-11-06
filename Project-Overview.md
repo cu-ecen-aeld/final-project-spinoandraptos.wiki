@@ -26,11 +26,8 @@ Buildroot repository will be hosted at
 
 Application code will be hosted at https://github.com/cu-ecen-aeld/final-project-spinoandraptos
 
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
 # Team project members:
-TBD: list members. List high level role in the project for each member
+Juncheng Man - Responsible for build setup, hardware design and embedded firmware
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
