@@ -1,5 +1,5 @@
 # Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+For the final project, I will be creating an English pronunciation trainer on the Raspberry Pi 4. The setup will consist of a single transmitter and a single receiver using IR LED's and supporting circuitry. In one implementation, we will show Morse Code transmission between two different Raspberry Pi's. In another, we will show a file transfer in a loopback configuration on a single Raspberry Pi.
 
 # Target Build System
 I plan to use Buildroot v2020.02.x to deploy to [Raspberry Pi 4 and Raspberry Pi 3B]
