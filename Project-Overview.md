@@ -2,10 +2,10 @@
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+I plan to use Buildroot v2020.02.x to deploy to [Raspberry Pi 4 and Raspberry Pi 3B]
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+My project plans to support Raspberry Pi 4 hardware utilizing an SD card to load custom buildroot Linux image. In addition to the Linux buildroot image, I will also sideload with myfinal project package as aesd-assignments package. This is all based off my Assignment 5 buildroot repository.
 
 TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
 
