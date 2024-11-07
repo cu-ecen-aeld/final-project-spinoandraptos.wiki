@@ -9,17 +9,17 @@ My project will use the Raspberry Pi 3B platform using a custom image built usin
 
 # Open Source Projects Used:
 Python packages
-1. pyaudio
-2. wave
-3. os
-4. numpy
-5. sys
-6. types 
-7. re
-8. rVADfast
-9. scipy.io.wavfile
-10. torch
-11. transformers
+1. pyaudio: https://pypi.org/project/PyAudio/
+2. wave: https://pypi.org/project/Wave/
+3. os: Part of python3 package
+4. numpy: https://pypi.org/project/numpy/
+5. sys: Part of python3 package
+6. types: Part of python3 package
+7. re: Part of python3 package
+8. rVADfast: https://pypi.org/project/rVADfast/
+9. scipy: https://pypi.org/project/scipy/
+10. torch: https://pypi.org/project/torch/
+11. transformers: https://pypi.org/project/transformers/
 
 # Previously Discussed Content
 The Buildroot content created for the assignments will be modified for this purpose. No other previously discussed content will be used.
