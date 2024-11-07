@@ -22,7 +22,7 @@ Python packages
 11. transformers
 
 # Previously Discussed Content
-The Buildroot content created for the assignments will be modified for this purpose. No other previously discusses content will be used.
+The Buildroot content created for the assignments will be modified for this purpose. No other previously discussed content will be used.
 
 # New Content
 The new content to be implemented will be a Python-based application that provides automatic pronunciation grading for specified English words. GPIO, I2C and USB interfacing will also be implemented.
