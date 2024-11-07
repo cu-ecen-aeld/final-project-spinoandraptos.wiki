@@ -7,6 +7,8 @@ I will use Buildroot to deploy to Raspberry Pi 3B.
 # Hardware Platform
 My project will use the Raspberry Pi 3B platform using a custom image built using builtroot. The Raspberry Pi 3B will be borrowed from the E-store. The microphone, LCD display, and pushbutton will be self-sourced. 
 
+![System Architecture](https://github.com/cu-ecen-aeld/final-project-spinoandraptos/blob/main/Sys%20Arch.png)
+
 # Open Source Projects Used:
 Python packages
 1. pyaudio: https://pypi.org/project/PyAudio/
