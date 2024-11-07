@@ -1,26 +1,37 @@
 # Overview
-For the final project, I will be creating an English pronunciation grader on the Raspberry Pi 4. The setup will consist of a microphone and a LCD display connected to the Raspberry Pi 4. The microphone will be used for 
+For the final project, I will be creating an English pronunciation grader on the Raspberry Pi 3B. The setup will consist of a microphone and a LCD display connected to the Raspberry Pi 3B. The microphone will be used for user input audio recording and the LCD for displaying the user's pronunciation score. In addition, a push button will be used for triggering and stopping recording of user audio.
 
 # Target Build System
-I plan to use Buildroot v2024.02.x to deploy to Raspberry Pi 4.
+I will use Buildroot to deploy to Raspberry Pi 3B.
 
 # Hardware Platform
-My project plans to support Raspberry Pi 4 hardware utilizing an SD card to load custom buildroot Linux image. In addition to the Linux buildroot image, I will also sideload with myfinal project package as aesd-assignments package. This is all based off my Assignment 5 buildroot repository. The Raspberry Pi 4 will be . The microphone and display will be 
+My project will use the Raspberry Pi 3B platform using a custom image built using builtroot. The Raspberry Pi 3B will be borrowed from the E-store. The microphone, LCD display, and pushbutton will be self-sourced. 
 
-# Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+# Open Source Projects Used:
+Python packages
+1. pyaudio
+2. wave
+3. os
+4. numpy
+5. sys
+6. types 
+7. re
+8. rVADfast
+9. scipy.io.wavfile
+10. torch
+11. transformers
 
 # Previously Discussed Content
 The Buildroot content created for the assignments will be modified for this purpose. No other previously discusses content will be used.
 
 # New Content
-The new content to be implemented will be a Python-based application that provides automatic pronunciation grading for specified English words.
+The new content to be implemented will be a Python-based application that provides automatic pronunciation grading for specified English words. GPIO, I2C and USB interfacing will also be implemented.
 
 # Shared Material
 There will be no shared materials, the Buildroot respository created for the assignments will be used as a reference for image building.
 
 # Source Code Organization
-Buildroot repository will be hosted at https://github.com/cu-ecen-aeld/final-project-spinoandraptos
+Buildroot repository will be hosted at https://github.com/spinoandraptos/final-project-assignment-spinoandraptos
 
 Application code will be hosted at https://github.com/cu-ecen-aeld/final-project-spinoandraptos
 
