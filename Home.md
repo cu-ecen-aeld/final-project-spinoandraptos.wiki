@@ -5,11 +5,11 @@ For the final project, I will be creating an English pronunciation grader on the
 I will use Buildroot to deploy to Raspberry Pi 3B.
 
 # Hardware Platform
-My project will use the Raspberry Pi 3B platform using a custom image built using builtroot. The Raspberry Pi 3B will be borrowed from the E-store. The microphone, LCD display, and pushbutton will be self-sourced. 
+My project will use the Raspberry Pi 3B platform using a custom image built using builtroot. The Raspberry Pi 3B will be borrowed from the E-store. The microphone, LCD display, and pushbutton will be self-sourced. <br />
 
 
 ![System Architecture](https://github.com/cu-ecen-aeld/final-project-spinoandraptos/blob/main/Sys%20Arch.png)
-
+<br />
 
 # Open Source Projects Used:
 Python packages
