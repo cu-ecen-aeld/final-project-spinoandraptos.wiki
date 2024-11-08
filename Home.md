@@ -42,4 +42,4 @@ Application code will be hosted at https://github.com/cu-ecen-aeld/final-project
 Juncheng Man - Responsible for both hardware design and firmware design
 
 # Schedule Page
-[Schedule Page](https://github.com/cu-ecen-aeld/final-project-spinoandraptos/wiki/)
+[Schedule Page](https://github.com/users/spinoandraptos/projects/1/views/1)
