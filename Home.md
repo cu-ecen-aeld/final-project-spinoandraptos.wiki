@@ -21,8 +21,9 @@ Python packages
 7. re: Part of python3 package
 8. rVADfast: https://pypi.org/project/rVADfast/
 9. scipy: https://pypi.org/project/scipy/
-10. torch: https://pypi.org/project/torch/
 11. transformers: https://pypi.org/project/transformers/
+12. RPLCD: https://pypi.org/project/RPLCD/
+13. RPI.GPIO: https://pypi.org/project/RPi.GPIO/
 
 # Previously Discussed Content
 The Buildroot content created for the assignments will be modified for this purpose. No other previously discussed content will be used.
