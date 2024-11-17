@@ -19,7 +19,6 @@ Python packages
 5. sys: Part of python3 package
 6. types: Part of python3 package
 7. re: Part of python3 package
-8. rVADfast: https://pypi.org/project/rVADfast/
 9. transformers: https://pypi.org/project/transformers/
 10. RPLCD: https://pypi.org/project/RPLCD/
 11. RPI.GPIO: https://pypi.org/project/RPi.GPIO/
