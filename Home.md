@@ -23,7 +23,7 @@ Python packages
 10. RPLCD: https://pypi.org/project/RPLCD/
 11. RPI.GPIO: https://pypi.org/project/RPi.GPIO/
 12. torch: https://pypi.org/project/torch/
-13. pip: https://pypi.org/project/pip
+13. pip: Part of buildroot target packages
 14. librosa: https://pypi.org/project/librosa/
 15. pyyaml: Part of buildroot target packages
 
