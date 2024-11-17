@@ -1,5 +1,5 @@
 # Overview
-For the final project, I will be creating an English pronunciation grader on the Raspberry Pi 3B. The setup will consist of a microphone and a LCD display connected to the Raspberry Pi 3B. The microphone will be used for user input audio recording and the LCD for displaying the user's pronunciation score. In addition, a push button will be used for triggering and stopping recording of user audio.
+For the final project, I will be creating an English pronunciation grader powered by a Automatic Speech Recognition (ASR) model on the Raspberry Pi 3B. The setup will consist of a microphone and a LCD display connected to the Raspberry Pi 3B. The microphone will be used for user input audio recording and the LCD for displaying the user's pronunciation score. In addition, a push button will be used for triggering and stopping recording of user audio.
 
 # Target Build System
 I will use Buildroot to deploy to Raspberry Pi 3B.
