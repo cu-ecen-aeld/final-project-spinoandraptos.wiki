@@ -1,5 +1,5 @@
 # Overview
-For the final project, I will be creating an English pronunciation grader powered by a Automatic Speech Recognition (ASR) model on the Raspberry Pi 3B. The setup will consist of a microphone and a LCD display connected to the Raspberry Pi 3B. The microphone will be used for user input audio recording and the LCD for displaying the user's pronunciation score. In addition, a push button will be used for triggering and stopping recording of user audio.
+For the final project, I will be creating an English pronunciation grader powered by a Automatic Speech Recognition (ASR) model on the Raspberry Pi 3B. The setup will consist of a push button, microphone and LCD display connected to the Raspberry Pi 3B. The microphone will be used for user input audio recording and the LCD for displaying the user's pronunciation score. The push button will be used for triggering and stopping recording of user audio.
 
 # Target Build System
 I will use Buildroot to deploy to Raspberry Pi 3B.
@@ -31,7 +31,7 @@ Python packages
 The Buildroot content created for the assignments will be modified for this purpose. No other previously discussed content will be used.
 
 # New Content
-The new content to be implemented will be a Python-based application that provides automatic pronunciation grading for specified English words. GPIO, I2C and USB interfacing will also be implemented.
+The new content to be implemented will be a Python-based application that provides automatic pronunciation grading for specified English words. GPIO and USB interfacing will also be implemented.
 
 # Shared Material
 There will be no shared materials, the Buildroot respository created for the assignments will be used as a reference for image building.
