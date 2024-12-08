@@ -23,9 +23,8 @@ Python packages
 10. RPLCD: https://pypi.org/project/RPLCD/
 11. RPI.GPIO: https://pypi.org/project/RPi.GPIO/
 13. pip: Part of buildroot target packages
-14. librosa: https://pypi.org/project/librosa/
-15. pyyaml: Part of buildroot target packages
-16. openai-whisper: https://pypi.org/project/openai-whisper/
+14. pyyaml: Part of buildroot target packages
+15. pocketsphinx: https://pypi.org/project/pocketsphinx/
 
 # Previously Discussed Content
 The Buildroot content created for the assignments will be modified for this purpose. No other previously discussed content will be used.
