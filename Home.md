@@ -19,7 +19,6 @@ Python packages
 5. sys: Part of python3 package
 6. types: Part of python3 package
 7. re: Part of python3 package
-9. transformers: https://pypi.org/project/transformers/
 10. RPLCD: https://pypi.org/project/RPLCD/
 11. RPI.GPIO: https://pypi.org/project/RPi.GPIO/
 13. pip: Part of buildroot target packages
