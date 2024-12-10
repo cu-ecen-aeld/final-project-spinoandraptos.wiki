@@ -4,7 +4,7 @@ This page provides an overview of Juncheng Man's contribution to the AESD Final 
 
 # Video Outline
 
-See <TODO: insert link to video>
+See [video here](https://drive.google.com/file/d/1jXPRuq7WVi_9U-t7bwJqHB4QwtOeT2hx/view?usp=sharing)
 
 The video demonstrates:
 
